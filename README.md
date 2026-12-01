@@ -1,1 +1,1 @@
-# divyansh-quiz
+# quiz-arena
